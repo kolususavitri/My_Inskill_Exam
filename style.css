@@ -1,0 +1,35 @@
+body{
+    background:linear-gradient(90deg,rgb(172, 172, 224),white,rgb(160, 160, 212));
+    color:black;
+    font-family: 'Times New Roman', Times, serif;
+}
+.leftpanel{
+    display: grid;
+    justify-content: center;
+   
+}
+.rightpanel{
+   display: grid;
+ justify-content: center;
+}
+img{
+    width:100px;
+    height:100px;
+    margin-left: 1200px;
+}
+.header{
+    text-align: center;
+    padding: 10px;
+    margin:0;
+}
+@media screen {
+    body{
+    
+   margin: 0;
+    padding: 10px;
+    
+}}
+h2{
+    text-align: center;
+}
+
